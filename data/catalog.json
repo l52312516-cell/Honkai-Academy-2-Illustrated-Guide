@@ -1,0 +1,2694 @@
+{
+  "version": "2026-08-07T17:30:43.148Z",
+  "source": "teos2.fandom.com + mzh.moegirl.org.cn",
+  "entries": [
+    {
+      "id": "moegirl-5c1d11489edcc167",
+      "type": "character",
+      "name": "阿库莉亚",
+      "aliases": [
+        "阿库莉亚"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/12b99e6789b3f4b5ead346f9373879c8769802cf.png"
+    },
+    {
+      "id": "moegirl-99e0611383f07d7c",
+      "type": "character",
+      "name": "布洛妮娅·扎伊切克",
+      "aliases": [
+        "布洛妮娅·扎伊切克"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E7%90%AA%E4%BA%9A%E5%A8%9C%C2%B7%E5%8D%A1%E6%96%AF%E5%85%B0%E5%A8%9C(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/177fb296bb6ecd41a1118250e7a4d1d4a70dfb0d.png"
+    },
+    {
+      "id": "moegirl-6fff517d176e8abd",
+      "type": "character",
+      "name": "布洛妮娅【银狼归来】",
+      "aliases": [
+        "布洛妮娅【银狼归来】"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E5%B8%83%E6%B4%9B%E5%A6%AE%E5%A8%85%C2%B7%E6%89%8E%E4%BC%8A%E5%88%87%E5%85%8B(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/c6045a57a526316f815a6e34bcd0cfc14485df85.png"
+    },
+    {
+      "id": "moegirl-21315dd97b1351ef",
+      "type": "character",
+      "name": "德丽莎·阿波卡利斯",
+      "aliases": [
+        "德丽莎·阿波卡利斯"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E5%BE%B7%E4%B8%BD%E8%8E%8E%C2%B7%E9%98%BF%E6%B3%A2%E5%8D%A1%E5%88%A9%E6%96%AF(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/0ea6e059e282ff2763f596cf8ce97ec46b190d7a.png"
+    },
+    {
+      "id": "moegirl-ce61dcbd39eb7240",
+      "type": "character",
+      "name": "蒂亚拉",
+      "aliases": [
+        "蒂亚拉"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/9c473ccc3affc3d1fe8b70e9274f2096612bb671.png"
+    },
+    {
+      "id": "moegirl-57e46f3429875638",
+      "type": "character",
+      "name": "菲米莉丝",
+      "aliases": [
+        "菲米莉丝"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/fde76bc9ae4a0d717d78c86f99a6209c3fa5f050.png"
+    },
+    {
+      "id": "moegirl-af9515aef835fd5e",
+      "type": "character",
+      "name": "芙兰",
+      "aliases": [
+        "芙兰"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/68e19e56d3fd243d2ce90fcbc581279160dfa698.png"
+    },
+    {
+      "id": "moegirl-f9cf35ec4edee05d",
+      "type": "character",
+      "name": "符华",
+      "aliases": [
+        "符华"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E7%AC%A6%E5%8D%8E(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/5341508bb30b1b71dbea283bba85710ce77610f1.png"
+    },
+    {
+      "id": "moegirl-a44d3927be462deb",
+      "type": "character",
+      "name": "红理惠",
+      "aliases": [
+        "红理惠"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/3f971dcef83a94d76d770e805f2298b3a4a6e788.png"
+    },
+    {
+      "id": "moegirl-2b5e1768f3e42ea0",
+      "type": "character",
+      "name": "煌岚",
+      "aliases": [
+        "煌岚"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E5%B8%8C%E5%84%BF%C2%B7%E8%8A%99%E4%B9%90%E8%89%BE(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/5570a5a2c561b81d5733ed2bfdc6cf831f022b9e.png"
+    },
+    {
+      "id": "moegirl-6e1375eb43da83e3",
+      "type": "character",
+      "name": "迦娜",
+      "aliases": [
+        "迦娜"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/69d78935ef395e3ab5d7c45eee28907ddad62233.png"
+    },
+    {
+      "id": "moegirl-0c4a14ceb733d36e",
+      "type": "character",
+      "name": "卡琳",
+      "aliases": [
+        "卡琳"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/d39811ebd1a87239668cf98ed0a14b2e5495aa31.png"
+    },
+    {
+      "id": "moegirl-df4c3d7a35b5e157",
+      "type": "character",
+      "name": "拉妮艾特",
+      "aliases": [
+        "拉妮艾特"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/9877bb145dd64711b0dfbef3e6ccaa62d79536c3.png"
+    },
+    {
+      "id": "fandom-97",
+      "type": "character",
+      "name": "雷电 芽衣",
+      "aliases": [
+        "雷电 芽衣"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%9B%B7%E7%94%B5_%E8%8A%BD%E8%A1%A3",
+      "image": "img/character/3a5f4a91f3ba5fb3b8116dd0d91da1f7c403cf51.jpg"
+    },
+    {
+      "id": "moegirl-a2f284666f756597",
+      "type": "character",
+      "name": "雷电芽衣",
+      "aliases": [
+        "雷电芽衣"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E9%9B%B7%E7%94%B5%E8%8A%BD%E8%A1%A3(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/a4638aaea44b5727249ed37fd62fc26bf7d15aa1.png"
+    },
+    {
+      "id": "moegirl-7fcdc9606b21ebef",
+      "type": "character",
+      "name": "丽塔·洛丝薇瑟",
+      "aliases": [
+        "丽塔·洛丝薇瑟"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E4%B8%BD%E5%A1%94%C2%B7%E6%B4%9B%E4%B8%9D%E8%96%87%E7%91%9F(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/d9df2d075aedbf54d9531d62d22181e42b013a3c.png"
+    },
+    {
+      "id": "moegirl-c12ec2f411d1cadc",
+      "type": "character",
+      "name": "宁蒂·阿波卡利斯",
+      "aliases": [
+        "宁蒂·阿波卡利斯"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/19c765c611d3c032286573947d571884dd21baa6.png"
+    },
+    {
+      "id": "moegirl-f0dd7c10295e8f98",
+      "type": "character",
+      "name": "蓬莱寺九霄",
+      "aliases": [
+        "蓬莱寺九霄"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/b9e3cf6a890c96323b984996f4e5c5c320b6bc27.png"
+    },
+    {
+      "id": "fandom-94",
+      "type": "character",
+      "name": "琪亚娜 卡斯兰娜",
+      "aliases": [
+        "琪亚娜 卡斯兰娜"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%90%AA%E4%BA%9A%E5%A8%9C_%E5%8D%A1%E6%96%AF%E5%85%B0%E5%A8%9C",
+      "image": "img/character/e22be619dbab657255f2230fc8a627b51e93d126.jpg"
+    },
+    {
+      "id": "moegirl-576a176625796fce",
+      "type": "character",
+      "name": "琪亚娜·卡斯兰娜",
+      "aliases": [
+        "琪亚娜·卡斯兰娜"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E7%90%AA%E4%BA%9A%E5%A8%9C%C2%B7%E5%8D%A1%E6%96%AF%E5%85%B0%E5%A8%9C(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/06b135c05f733151fca3ca562d282db0c116b20a.png"
+    },
+    {
+      "id": "moegirl-0538d7f0ce938e1c",
+      "type": "character",
+      "name": "诗音",
+      "aliases": [
+        "诗音"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/ceb187d3f6621bfe6617589891ccc013d17cf8c9.png"
+    },
+    {
+      "id": "moegirl-8b77abbe354f1bb7",
+      "type": "character",
+      "name": "无量塔姬子",
+      "aliases": [
+        "无量塔姬子"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E6%97%A0%E9%87%8F%E5%A1%94%E5%A7%AC%E5%AD%90(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/081883159c986953234f2bc201ee1b58282a4542.png"
+    },
+    {
+      "id": "moegirl-0565c5aa2db462b0",
+      "type": "character",
+      "name": "无色辉火",
+      "aliases": [
+        "无色辉火"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/dadf57de92f659f46aa18e345b438178901db7cf.png"
+    },
+    {
+      "id": "moegirl-bb80341e0a32ed7a",
+      "type": "character",
+      "name": "西琳",
+      "aliases": [
+        "西琳"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E8%A5%BF%E7%90%B3(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/3aa407609e74b0cc5f2c201814e5f0568c617ba0.png"
+    },
+    {
+      "id": "moegirl-150a4ed7f36e2c91",
+      "type": "character",
+      "name": "希儿·芙乐艾",
+      "aliases": [
+        "希儿·芙乐艾"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/%E5%B8%8C%E5%84%BF%C2%B7%E8%8A%99%E4%B9%90%E8%89%BE(%E5%B4%A9%E5%9D%8F%E5%AD%A6%E5%9B%AD2)",
+      "image": "img/character/413d9585456a45f18ab69d0872665866632b4ef0.png"
+    },
+    {
+      "id": "moegirl-a29f4969434db017",
+      "type": "character",
+      "name": "杏·玛尔",
+      "aliases": [
+        "杏·玛尔"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/593cda34e1dcd34b45c24eccdbda6028486ca304.png"
+    },
+    {
+      "id": "moegirl-1a576bc6d20a7273",
+      "type": "character",
+      "name": "伊瑟琳·利维休斯",
+      "aliases": [
+        "伊瑟琳·利维休斯"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://mzh.moegirl.org.cn/崩坏学园2",
+      "image": "img/character/eed165828057d936d4a330e10e417f8599396bc4.png"
+    },
+    {
+      "id": "fandom-3386",
+      "type": "weapon",
+      "name": "阿达诺斯的裁决",
+      "aliases": [
+        "阿达诺斯的裁决"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%98%BF%E8%BE%BE%E8%AF%BA%E6%96%AF%E7%9A%84%E8%A3%81%E5%86%B3",
+      "image": ""
+    },
+    {
+      "id": "fandom-2750",
+      "type": "weapon",
+      "name": "阿耳戈斯之眼",
+      "aliases": [
+        "阿耳戈斯之眼"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%98%BF%E8%80%B3%E6%88%88%E6%96%AF%E4%B9%8B%E7%9C%BC",
+      "image": ""
+    },
+    {
+      "id": "fandom-3272",
+      "type": "weapon",
+      "name": "阿瑞斯·纷争",
+      "aliases": [
+        "阿瑞斯·纷争"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%98%BF%E7%91%9E%E6%96%AF%C2%B7%E7%BA%B7%E4%BA%89",
+      "image": "img/weapon/a9ece03697ba27ea606cc1905a3ce41bec50e768.jpg"
+    },
+    {
+      "id": "fandom-437",
+      "type": "weapon",
+      "name": "阿修罗之怒",
+      "aliases": [
+        "阿修罗之怒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%98%BF%E4%BF%AE%E7%BD%97%E4%B9%8B%E6%80%92",
+      "image": "img/weapon/e6f4b2a94c85f90295da68d06176ef5f98fc2a9e.jpg"
+    },
+    {
+      "id": "fandom-589",
+      "type": "weapon",
+      "name": "奥丁·永恒之枪",
+      "aliases": [
+        "奥丁·永恒之枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A5%A5%E4%B8%81%C2%B7%E6%B0%B8%E6%81%92%E4%B9%8B%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-1354",
+      "type": "weapon",
+      "name": "奥丁之火",
+      "aliases": [
+        "奥丁之火"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A5%A5%E4%B8%81%E4%B9%8B%E7%81%AB",
+      "image": ""
+    },
+    {
+      "id": "fandom-2759",
+      "type": "weapon",
+      "name": "奥拉尼德斯的臂膀",
+      "aliases": [
+        "奥拉尼德斯的臂膀"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A5%A5%E6%8B%89%E5%B0%BC%E5%BE%B7%E6%96%AF%E7%9A%84%E8%87%82%E8%86%80",
+      "image": ""
+    },
+    {
+      "id": "fandom-3512",
+      "type": "weapon",
+      "name": "巴鲁蒙格",
+      "aliases": [
+        "巴鲁蒙格"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%B7%B4%E9%B2%81%E8%92%99%E6%A0%BC",
+      "image": "img/weapon/f8adc54b7cd959c8464737b0758cc5d305b95e05.jpg"
+    },
+    {
+      "id": "fandom-3513",
+      "type": "weapon",
+      "name": "巴鲁蒙格·技",
+      "aliases": [
+        "巴鲁蒙格·技"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%B7%B4%E9%B2%81%E8%92%99%E6%A0%BC%C2%B7%E6%8A%80",
+      "image": "img/weapon/234180f5e9b3c0f2bc22a86c6c8c55ab21782b5d.jpg"
+    },
+    {
+      "id": "fandom-3514",
+      "type": "weapon",
+      "name": "巴鲁蒙格·斩",
+      "aliases": [
+        "巴鲁蒙格·斩"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%B7%B4%E9%B2%81%E8%92%99%E6%A0%BC%C2%B7%E6%96%A9",
+      "image": "img/weapon/ad6d16255389b2169043f8a97c5b4c548b178ba9.jpg"
+    },
+    {
+      "id": "fandom-3428",
+      "type": "weapon",
+      "name": "白",
+      "aliases": [
+        "白"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%99%BD",
+      "image": ""
+    },
+    {
+      "id": "fandom-446",
+      "type": "weapon",
+      "name": "贝露丹迪女神圣衣",
+      "aliases": [
+        "贝露丹迪女神圣衣"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B4%9D%E9%9C%B2%E4%B8%B9%E8%BF%AA%E5%A5%B3%E7%A5%9E%E5%9C%A3%E8%A1%A3",
+      "image": "img/weapon/ace8e517e7ad9be830ca00d8bee506c7df0c79c8.jpg"
+    },
+    {
+      "id": "fandom-414",
+      "type": "weapon",
+      "name": "备用弹夹",
+      "aliases": [
+        "备用弹夹"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A4%87%E7%94%A8%E5%BC%B9%E5%A4%B9",
+      "image": "img/weapon/0356a312714746e78236226ed7f9e4eaf6465d10.jpg"
+    },
+    {
+      "id": "fandom-619",
+      "type": "weapon",
+      "name": "哔哩哔哩",
+      "aliases": [
+        "哔哩哔哩"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9",
+      "image": "img/weapon/47cf74a887c329c9627f31d2c1b2360df90ad264.jpg"
+    },
+    {
+      "id": "fandom-376",
+      "type": "weapon",
+      "name": "补给倍化术",
+      "aliases": [
+        "补给倍化术"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%A1%A5%E7%BB%99%E5%80%8D%E5%8C%96%E6%9C%AF",
+      "image": "img/weapon/dbe4ad58830d3826880a7bbe17d6c2ec06df330f.jpg"
+    },
+    {
+      "id": "fandom-1353",
+      "type": "weapon",
+      "name": "草泥马便便",
+      "aliases": [
+        "草泥马便便"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%8D%89%E6%B3%A5%E9%A9%AC%E4%BE%BF%E4%BE%BF",
+      "image": "img/weapon/1b5c5368203b621f8387a8a4db4bbc81fe01d576.jpg"
+    },
+    {
+      "id": "fandom-624",
+      "type": "weapon",
+      "name": "超电磁操作服",
+      "aliases": [
+        "超电磁操作服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B6%85%E7%94%B5%E7%A3%81%E6%93%8D%E4%BD%9C%E6%9C%8D",
+      "image": "img/weapon/e0f6f7a4c832a54def022ae2e39710d05d0c3d43.jpg"
+    },
+    {
+      "id": "fandom-663",
+      "type": "weapon",
+      "name": "超电磁手炮",
+      "aliases": [
+        "超电磁手炮"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B6%85%E7%94%B5%E7%A3%81%E6%89%8B%E7%82%AE",
+      "image": ""
+    },
+    {
+      "id": "fandom-234",
+      "type": "weapon",
+      "name": "超电磁霰弹枪",
+      "aliases": [
+        "超电磁霰弹枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B6%85%E7%94%B5%E7%A3%81%E9%9C%B0%E5%BC%B9%E6%9E%AA",
+      "image": "img/weapon/34c52659808aa05fceddf557a80279a6269871a8.jpg"
+    },
+    {
+      "id": "fandom-616",
+      "type": "weapon",
+      "name": "超电磁自爆弹",
+      "aliases": [
+        "超电磁自爆弹"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B6%85%E7%94%B5%E7%A3%81%E8%87%AA%E7%88%86%E5%BC%B9",
+      "image": ""
+    },
+    {
+      "id": "fandom-268",
+      "type": "weapon",
+      "name": "超电导狙击步枪",
+      "aliases": [
+        "超电导狙击步枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B6%85%E7%94%B5%E5%AF%BC%E7%8B%99%E5%87%BB%E6%AD%A5%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-704",
+      "type": "weapon",
+      "name": "盗宝娘套装",
+      "aliases": [
+        "盗宝娘套装"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%9B%97%E5%AE%9D%E5%A8%98%E5%A5%97%E8%A3%85",
+      "image": "img/weapon/5e90551fa85d49384d9418749e9a397c7347ef20.jpg"
+    },
+    {
+      "id": "fandom-404",
+      "type": "weapon",
+      "name": "第一支部军礼服",
+      "aliases": [
+        "第一支部军礼服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%AC%AC%E4%B8%80%E6%94%AF%E9%83%A8%E5%86%9B%E7%A4%BC%E6%9C%8D",
+      "image": "img/weapon/d202f74a0ab9e8d79f3ad544af7fd0f2ed3c9946.jpg"
+    },
+    {
+      "id": "fandom-3271",
+      "type": "weapon",
+      "name": "绯狱·湮灭",
+      "aliases": [
+        "绯狱·湮灭"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%BB%AF%E7%8B%B1%C2%B7%E6%B9%AE%E7%81%AD",
+      "image": "img/weapon/90520ae4b75737a961236d0428a947f70de7e1fd.jpg"
+    },
+    {
+      "id": "fandom-416",
+      "type": "weapon",
+      "name": "芬里尔獠牙",
+      "aliases": [
+        "芬里尔獠牙"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%8A%AC%E9%87%8C%E5%B0%94%E7%8D%A0%E7%89%99",
+      "image": "img/weapon/36d82846a9a1abbeeac152a05ff1735603424dfb.jpg"
+    },
+    {
+      "id": "fandom-336",
+      "type": "weapon",
+      "name": "弗兰基SPAS-12",
+      "aliases": [
+        "弗兰基SPAS-12"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%BC%97%E5%85%B0%E5%9F%BASPAS-12",
+      "image": ""
+    },
+    {
+      "id": "fandom-2755",
+      "type": "weapon",
+      "name": "弗雷之曜",
+      "aliases": [
+        "弗雷之曜"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%BC%97%E9%9B%B7%E4%B9%8B%E6%9B%9C",
+      "image": "img/weapon/ebc9cb3de9c2ff31f83a0edbf483dea54de060c8.jpg"
+    },
+    {
+      "id": "fandom-2762",
+      "type": "weapon",
+      "name": "芙蕾雅的召唤",
+      "aliases": [
+        "芙蕾雅的召唤"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%8A%99%E8%95%BE%E9%9B%85%E7%9A%84%E5%8F%AC%E5%94%A4",
+      "image": ""
+    },
+    {
+      "id": "fandom-590",
+      "type": "weapon",
+      "name": "海姆达尔号角",
+      "aliases": [
+        "海姆达尔号角"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%B5%B7%E5%A7%86%E8%BE%BE%E5%B0%94%E5%8F%B7%E8%A7%92",
+      "image": "img/weapon/2bcf9d75980356878be0b044b9925b4a467ed38d.jpg"
+    },
+    {
+      "id": "fandom-454",
+      "type": "weapon",
+      "name": "赫尔·冰霜",
+      "aliases": [
+        "赫尔·冰霜"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B5%AB%E5%B0%94%C2%B7%E5%86%B0%E9%9C%9C",
+      "image": "img/weapon/64d5cd13ae268a8dec5d689b3d04b580583fd933.jpg"
+    },
+    {
+      "id": "fandom-2774",
+      "type": "weapon",
+      "name": "赫尔墨斯的旅行衣",
+      "aliases": [
+        "赫尔墨斯的旅行衣"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B5%AB%E5%B0%94%E5%A2%A8%E6%96%AF%E7%9A%84%E6%97%85%E8%A1%8C%E8%A1%A3",
+      "image": ""
+    },
+    {
+      "id": "fandom-448",
+      "type": "weapon",
+      "name": "赫尔之魂",
+      "aliases": [
+        "赫尔之魂"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B5%AB%E5%B0%94%E4%B9%8B%E9%AD%82",
+      "image": "img/weapon/a33f9db6381439e150e2ce38aa6695dd2562089a.jpg"
+    },
+    {
+      "id": "fandom-2753",
+      "type": "weapon",
+      "name": "赫菲斯托斯·爆燃",
+      "aliases": [
+        "赫菲斯托斯·爆燃"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%B5%AB%E8%8F%B2%E6%96%AF%E6%89%98%E6%96%AF%C2%B7%E7%88%86%E7%87%83",
+      "image": ""
+    },
+    {
+      "id": "fandom-305",
+      "type": "weapon",
+      "name": "黑猫女仆装",
+      "aliases": [
+        "黑猫女仆装"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%BB%91%E7%8C%AB%E5%A5%B3%E4%BB%86%E8%A3%85",
+      "image": "img/weapon/a31fceb0d45d5b1686d17598d084251102eb7617.jpg"
+    },
+    {
+      "id": "fandom-628",
+      "type": "weapon",
+      "name": "狐妖人形",
+      "aliases": [
+        "狐妖人形"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%8B%90%E5%A6%96%E4%BA%BA%E5%BD%A2",
+      "image": "img/weapon/87a38f089796881b1a0a8a3779f7e4656205ac92.jpg"
+    },
+    {
+      "id": "fandom-3230",
+      "type": "weapon",
+      "name": "黄昏魔女",
+      "aliases": [
+        "黄昏魔女"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%BB%84%E6%98%8F%E9%AD%94%E5%A5%B3",
+      "image": ""
+    },
+    {
+      "id": "fandom-331",
+      "type": "weapon",
+      "name": "疾风术(初段)",
+      "aliases": [
+        "疾风术(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%96%BE%E9%A3%8E%E6%9C%AF(%E5%88%9D%E6%AE%B5)",
+      "image": ""
+    },
+    {
+      "id": "fandom-389",
+      "type": "weapon",
+      "name": "疾风术(高段)",
+      "aliases": [
+        "疾风术(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%96%BE%E9%A3%8E%E6%9C%AF(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/eaad79a1ab6ce9cf8537bc3b4ae616914bdbebae.jpg"
+    },
+    {
+      "id": "fandom-1355",
+      "type": "weapon",
+      "name": "杰尼提克斯学园制服",
+      "aliases": [
+        "杰尼提克斯学园制服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%9D%B0%E5%B0%BC%E6%8F%90%E5%85%8B%E6%96%AF%E5%AD%A6%E5%9B%AD%E5%88%B6%E6%9C%8D",
+      "image": "img/weapon/d56845bfd87070f938b2b86dcb789bd0cbe0079c.jpg"
+    },
+    {
+      "id": "fandom-252",
+      "type": "weapon",
+      "name": "禁止接触女王",
+      "aliases": [
+        "禁止接触女王"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%A6%81%E6%AD%A2%E6%8E%A5%E8%A7%A6%E5%A5%B3%E7%8E%8B",
+      "image": "img/weapon/e9cb8c2be7903df128f203f080b1d1697fb84551.jpg"
+    },
+    {
+      "id": "fandom-177",
+      "type": "weapon",
+      "name": "精灵",
+      "aliases": [
+        "精灵"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%B2%BE%E7%81%B5",
+      "image": "img/weapon/378e7235ed96193534b6cb92cac112f1e1320338.jpg"
+    },
+    {
+      "id": "fandom-2723",
+      "type": "weapon",
+      "name": "精确瞄准",
+      "aliases": [
+        "精确瞄准"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%B2%BE%E7%A1%AE%E7%9E%84%E5%87%86",
+      "image": ""
+    },
+    {
+      "id": "fandom-388",
+      "type": "weapon",
+      "name": "精英猎手",
+      "aliases": [
+        "精英猎手"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%B2%BE%E8%8B%B1%E7%8C%8E%E6%89%8B",
+      "image": "img/weapon/bb61a8f787dcdda1b0609e40f84019f8720d0527.jpg"
+    },
+    {
+      "id": "fandom-280",
+      "type": "weapon",
+      "name": "狙击幽灵(初段)",
+      "aliases": [
+        "狙击幽灵(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%8B%99%E5%87%BB%E5%B9%BD%E7%81%B5(%E5%88%9D%E6%AE%B5)",
+      "image": ""
+    },
+    {
+      "id": "fandom-605",
+      "type": "weapon",
+      "name": "狙击幽灵(高段)",
+      "aliases": [
+        "狙击幽灵(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%8B%99%E5%87%BB%E5%B9%BD%E7%81%B5(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/1c1cf9216ce76782351be8a2ad71b1de20755035.jpg"
+    },
+    {
+      "id": "fandom-52",
+      "type": "weapon",
+      "name": "柯尔特巨蟒",
+      "aliases": [
+        "柯尔特巨蟒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%9F%AF%E5%B0%94%E7%89%B9%E5%B7%A8%E8%9F%92",
+      "image": ""
+    },
+    {
+      "id": "fandom-3429",
+      "type": "weapon",
+      "name": "空",
+      "aliases": [
+        "空"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%A9%BA",
+      "image": ""
+    },
+    {
+      "id": "fandom-420",
+      "type": "weapon",
+      "name": "快速逃生",
+      "aliases": [
+        "快速逃生"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%BF%AB%E9%80%9F%E9%80%83%E7%94%9F",
+      "image": "img/weapon/82050c3690d56e25b6dbf20e144d776d20cc4ecf.jpg"
+    },
+    {
+      "id": "fandom-591",
+      "type": "weapon",
+      "name": "狂战士",
+      "aliases": [
+        "狂战士"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%8B%82%E6%88%98%E5%A3%AB",
+      "image": "img/weapon/b0105471c58fc2cafee4357afc1799d88ac26d62.jpg"
+    },
+    {
+      "id": "fandom-244",
+      "type": "weapon",
+      "name": "雷明顿M870",
+      "aliases": [
+        "雷明顿M870"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%9B%B7%E6%98%8E%E9%A1%BFM870",
+      "image": ""
+    },
+    {
+      "id": "fandom-433",
+      "type": "weapon",
+      "name": "里莲华",
+      "aliases": [
+        "里莲华"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%87%8C%E8%8E%B2%E5%8D%8E",
+      "image": "img/weapon/8777677f4dbe0b7c95247cc358f90e757038cd54.jpg"
+    },
+    {
+      "id": "fandom-184",
+      "type": "weapon",
+      "name": "立川学院制服",
+      "aliases": [
+        "立川学院制服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%AB%8B%E5%B7%9D%E5%AD%A6%E9%99%A2%E5%88%B6%E6%9C%8D",
+      "image": "img/weapon/75c678bb52a500c834e93b2727b2eefa8d3bf86b.jpg"
+    },
+    {
+      "id": "fandom-380",
+      "type": "weapon",
+      "name": "联合军野战服",
+      "aliases": [
+        "联合军野战服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%81%94%E5%90%88%E5%86%9B%E9%87%8E%E6%88%98%E6%9C%8D",
+      "image": "img/weapon/0499dca8ad37dc8d1ba42f649d4e72736377eb4b.jpg"
+    },
+    {
+      "id": "fandom-3519",
+      "type": "weapon",
+      "name": "灵刀·樱吹雪",
+      "aliases": [
+        "灵刀·樱吹雪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%81%B5%E5%88%80%C2%B7%E6%A8%B1%E5%90%B9%E9%9B%AA",
+      "image": "img/weapon/d6b6a0febafaf28a8b4c98f6aeffac5a9a2eced8.jpg"
+    },
+    {
+      "id": "fandom-456",
+      "type": "weapon",
+      "name": "卢西恩·密藏",
+      "aliases": [
+        "卢西恩·密藏"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%8D%A2%E8%A5%BF%E6%81%A9%C2%B7%E5%AF%86%E8%97%8F",
+      "image": "img/weapon/27fcb67aa9453f6501c6258ee4df8c09011500d6.jpg"
+    },
+    {
+      "id": "fandom-443",
+      "type": "weapon",
+      "name": "洛基·业火",
+      "aliases": [
+        "洛基·业火"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%B4%9B%E5%9F%BA%C2%B7%E4%B8%9A%E7%81%AB",
+      "image": ""
+    },
+    {
+      "id": "fandom-449",
+      "type": "weapon",
+      "name": "洛基附身",
+      "aliases": [
+        "洛基附身"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%B4%9B%E5%9F%BA%E9%99%84%E8%BA%AB",
+      "image": "img/weapon/deffbaf8e5f5b59763648bc19a8dc7dba083e617.jpg"
+    },
+    {
+      "id": "fandom-239",
+      "type": "weapon",
+      "name": "猛士MS-F1军斧",
+      "aliases": [
+        "猛士MS-F1军斧"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%8C%9B%E5%A3%ABMS-F1%E5%86%9B%E6%96%A7",
+      "image": "img/weapon/83e8c66cf76098070e323be6b61ee5fb97618b50.jpg"
+    },
+    {
+      "id": "fandom-167",
+      "type": "weapon",
+      "name": "喵",
+      "aliases": [
+        "喵"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%96%B5",
+      "image": "img/weapon/616ee7feb04c827c516997eaf9f9442fde866d71.jpg"
+    },
+    {
+      "id": "fandom-466",
+      "type": "weapon",
+      "name": "冥铁粉尘火箭弹",
+      "aliases": [
+        "冥铁粉尘火箭弹"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%86%A5%E9%93%81%E7%B2%89%E5%B0%98%E7%81%AB%E7%AE%AD%E5%BC%B9",
+      "image": ""
+    },
+    {
+      "id": "fandom-626",
+      "type": "weapon",
+      "name": "冥铁妖刀",
+      "aliases": [
+        "冥铁妖刀"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%86%A5%E9%93%81%E5%A6%96%E5%88%80",
+      "image": "img/weapon/a43f9d916e978b5fc3f8c7f6b890b15c1b3bc897.jpg"
+    },
+    {
+      "id": "fandom-627",
+      "type": "weapon",
+      "name": "冥铁制突击步枪",
+      "aliases": [
+        "冥铁制突击步枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%86%A5%E9%93%81%E5%88%B6%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA",
+      "image": "img/weapon/b0a21aefb180fe8832fc5a1ae49dcb9cd3d069fa.jpg"
+    },
+    {
+      "id": "fandom-3504",
+      "type": "weapon",
+      "name": "倪克斯之眼",
+      "aliases": [
+        "倪克斯之眼"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%80%AA%E5%85%8B%E6%96%AF%E4%B9%8B%E7%9C%BC",
+      "image": "img/weapon/0bf1676d779d2d5e57709a78f7cc925bb8410746.jpg"
+    },
+    {
+      "id": "fandom-3516",
+      "type": "weapon",
+      "name": "女王之怒",
+      "aliases": [
+        "女王之怒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A5%B3%E7%8E%8B%E4%B9%8B%E6%80%92",
+      "image": "img/weapon/3e1548694bc682c5615212afd76b3a7cc94de2da.jpg"
+    },
+    {
+      "id": "fandom-440",
+      "type": "weapon",
+      "name": "女武神长矛",
+      "aliases": [
+        "女武神长矛"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A5%B3%E6%AD%A6%E7%A5%9E%E9%95%BF%E7%9F%9B",
+      "image": ""
+    },
+    {
+      "id": "fandom-3503",
+      "type": "weapon",
+      "name": "女武神长矛·劫",
+      "aliases": [
+        "女武神长矛·劫"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A5%B3%E6%AD%A6%E7%A5%9E%E9%95%BF%E7%9F%9B%C2%B7%E5%8A%AB",
+      "image": ""
+    },
+    {
+      "id": "fandom-176",
+      "type": "weapon",
+      "name": "胖次",
+      "aliases": [
+        "胖次"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%83%96%E6%AC%A1",
+      "image": "img/weapon/bf1a7486a30f647f50851f6a87c63c56c7575400.jpg"
+    },
+    {
+      "id": "fandom-2765",
+      "type": "weapon",
+      "name": "普朗克触媒",
+      "aliases": [
+        "普朗克触媒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E8%A7%A6%E5%AA%92",
+      "image": ""
+    },
+    {
+      "id": "fandom-2747",
+      "type": "weapon",
+      "name": "普朗克防爆服",
+      "aliases": [
+        "普朗克防爆服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E9%98%B2%E7%88%86%E6%9C%8D",
+      "image": ""
+    },
+    {
+      "id": "fandom-2768",
+      "type": "weapon",
+      "name": "普朗克教义",
+      "aliases": [
+        "普朗克教义"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E6%95%99%E4%B9%89",
+      "image": ""
+    },
+    {
+      "id": "fandom-2738",
+      "type": "weapon",
+      "name": "普朗克狙击枪",
+      "aliases": [
+        "普朗克狙击枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E7%8B%99%E5%87%BB%E6%9E%AA",
+      "image": "img/weapon/2bdb2bb200b5c2496f7e94e7331b68e5d221ce59.jpg"
+    },
+    {
+      "id": "fandom-2741",
+      "type": "weapon",
+      "name": "普朗克手雷",
+      "aliases": [
+        "普朗克手雷"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E6%89%8B%E9%9B%B7",
+      "image": ""
+    },
+    {
+      "id": "fandom-2744",
+      "type": "weapon",
+      "name": "普朗克诱导弹",
+      "aliases": [
+        "普朗克诱导弹"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E8%AF%B1%E5%AF%BC%E5%BC%B9",
+      "image": ""
+    },
+    {
+      "id": "fandom-2737",
+      "type": "weapon",
+      "name": "普朗克阻击枪",
+      "aliases": [
+        "普朗克阻击枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%99%AE%E6%9C%97%E5%85%8B%E9%98%BB%E5%87%BB%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-453",
+      "type": "weapon",
+      "name": "七星陨铁刀",
+      "aliases": [
+        "七星陨铁刀"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E4%B8%83%E6%98%9F%E9%99%A8%E9%93%81%E5%88%80",
+      "image": "img/weapon/b3b97b60b766d97b2578aed3f2f015faf611ce4e.jpg"
+    },
+    {
+      "id": "fandom-183",
+      "type": "weapon",
+      "name": "千羽学园制服",
+      "aliases": [
+        "千羽学园制服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%8D%83%E7%BE%BD%E5%AD%A6%E5%9B%AD%E5%88%B6%E6%9C%8D",
+      "image": "img/weapon/f209282b6b6fc0de42f6c54c7f03148e4110d4ce.jpg"
+    },
+    {
+      "id": "fandom-604",
+      "type": "weapon",
+      "name": "枪械大师(高段)",
+      "aliases": [
+        "枪械大师(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%9E%AA%E6%A2%B0%E5%A4%A7%E5%B8%88(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/d23a95313c58339dd0b04a48a9f3bd3dfe907b71.jpg"
+    },
+    {
+      "id": "fandom-38",
+      "type": "weapon",
+      "name": "枪械大湿(初段)",
+      "aliases": [
+        "枪械大湿(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%9E%AA%E6%A2%B0%E5%A4%A7%E6%B9%BF(%E5%88%9D%E6%AE%B5)",
+      "image": "img/weapon/66d782ef9b5f75e3f4fbcdaf4c091e0d23370d06.jpg"
+    },
+    {
+      "id": "fandom-620",
+      "type": "weapon",
+      "name": "萨满术",
+      "aliases": [
+        "萨满术"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%90%A8%E6%BB%A1%E6%9C%AF",
+      "image": "img/weapon/0d72fa05925ac1089420933989eb5ded50fa5682.jpg"
+    },
+    {
+      "id": "fandom-250",
+      "type": "weapon",
+      "name": "色留袖和服",
+      "aliases": [
+        "色留袖和服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%89%B2%E7%95%99%E8%A2%96%E5%92%8C%E6%9C%8D",
+      "image": "img/weapon/524e0d7885f8d0a3fe6355e0f7af2962a85fb4e5.jpg"
+    },
+    {
+      "id": "fandom-3506",
+      "type": "weapon",
+      "name": "山本夜影武士刀",
+      "aliases": [
+        "山本夜影武士刀"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%B1%B1%E6%9C%AC%E5%A4%9C%E5%BD%B1%E6%AD%A6%E5%A3%AB%E5%88%80",
+      "image": ""
+    },
+    {
+      "id": "fandom-2661",
+      "type": "weapon",
+      "name": "神衣纯洁",
+      "aliases": [
+        "神衣纯洁"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%A5%9E%E8%A1%A3%E7%BA%AF%E6%B4%81",
+      "image": "img/weapon/84e18f7056c1131987d420b22298c63153accb7e.jpg"
+    },
+    {
+      "id": "fandom-2662",
+      "type": "weapon",
+      "name": "神衣鲜血",
+      "aliases": [
+        "神衣鲜血"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%A5%9E%E8%A1%A3%E9%B2%9C%E8%A1%80",
+      "image": "img/weapon/ee432b74bcfdb4e679c289faadadd1308d5f4a17.jpg"
+    },
+    {
+      "id": "fandom-593",
+      "type": "weapon",
+      "name": "诗库璐德女神圣衣",
+      "aliases": [
+        "诗库璐德女神圣衣"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%AF%97%E5%BA%93%E7%92%90%E5%BE%B7%E5%A5%B3%E7%A5%9E%E5%9C%A3%E8%A1%A3",
+      "image": "img/weapon/608628190c050dc0806d4e2b90255adfc481247c.jpg"
+    },
+    {
+      "id": "fandom-251",
+      "type": "weapon",
+      "name": "狮狮萌装",
+      "aliases": [
+        "狮狮萌装"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%8B%AE%E7%8B%AE%E8%90%8C%E8%A3%85",
+      "image": "img/weapon/3383cb22fd8461859e7ee3575b5ff5fcdeb5d1b9.jpg"
+    },
+    {
+      "id": "fandom-618",
+      "type": "weapon",
+      "name": "嗜血之刃",
+      "aliases": [
+        "嗜血之刃"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%97%9C%E8%A1%80%E4%B9%8B%E5%88%83",
+      "image": "img/weapon/0e4d212f0f8562c5863c9dd7dcfcfc951e6a3a4f.jpg"
+    },
+    {
+      "id": "fandom-768",
+      "type": "weapon",
+      "name": "噬魂法球",
+      "aliases": [
+        "噬魂法球"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%99%AC%E9%AD%82%E6%B3%95%E7%90%83",
+      "image": "img/weapon/41136c4e7a34785664a0bb1ce559badbc91d03d6.jpg"
+    },
+    {
+      "id": "fandom-182",
+      "type": "weapon",
+      "name": "手枪砖家(初段)",
+      "aliases": [
+        "手枪砖家(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%89%8B%E6%9E%AA%E7%A0%96%E5%AE%B6(%E5%88%9D%E6%AE%B5)",
+      "image": ""
+    },
+    {
+      "id": "fandom-272",
+      "type": "weapon",
+      "name": "手枪砖家（初段）",
+      "aliases": [
+        "手枪砖家（初段）"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%89%8B%E6%9E%AA%E7%A0%96%E5%AE%B6%EF%BC%88%E5%88%9D%E6%AE%B5%EF%BC%89",
+      "image": ""
+    },
+    {
+      "id": "fandom-559",
+      "type": "weapon",
+      "name": "手枪砖家(高段)",
+      "aliases": [
+        "手枪砖家(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%89%8B%E6%9E%AA%E7%A0%96%E5%AE%B6(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/3a509c2c4368025cf35759c68b1e0e9d50022fde.jpg"
+    },
+    {
+      "id": "fandom-3389",
+      "type": "weapon",
+      "name": "斯嘉蒂·冰心",
+      "aliases": [
+        "斯嘉蒂·冰心"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%96%AF%E5%98%89%E8%92%82%C2%B7%E5%86%B0%E5%BF%83",
+      "image": ""
+    },
+    {
+      "id": "fandom-379",
+      "type": "weapon",
+      "name": "死神吐息·破",
+      "aliases": [
+        "死神吐息·破"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%AD%BB%E7%A5%9E%E5%90%90%E6%81%AF%C2%B7%E7%A0%B4",
+      "image": "img/weapon/7d93d74e558aed41a68cce5078477d9470c218a8.jpg"
+    },
+    {
+      "id": "fandom-246",
+      "type": "weapon",
+      "name": "死神吐息·瞬",
+      "aliases": [
+        "死神吐息·瞬"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%AD%BB%E7%A5%9E%E5%90%90%E6%81%AF%C2%B7%E7%9E%AC",
+      "image": "img/weapon/0b2af0895185c8ca24e7863661002aa7d662545e.jpg"
+    },
+    {
+      "id": "fandom-2659",
+      "type": "weapon",
+      "name": "死亡之主",
+      "aliases": [
+        "死亡之主"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%AD%BB%E4%BA%A1%E4%B9%8B%E4%B8%BB",
+      "image": "img/weapon/64acb0c19f7fca480a94b1f814eb7ca6d7d49afe.jpg"
+    },
+    {
+      "id": "fandom-419",
+      "type": "weapon",
+      "name": "苏里尔獠牙",
+      "aliases": [
+        "苏里尔獠牙"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%8B%8F%E9%87%8C%E5%B0%94%E7%8D%A0%E7%89%99",
+      "image": ""
+    },
+    {
+      "id": "fandom-2771",
+      "type": "weapon",
+      "name": "索尔的庇佑",
+      "aliases": [
+        "索尔的庇佑"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%B4%A2%E5%B0%94%E7%9A%84%E5%BA%87%E4%BD%91",
+      "image": ""
+    },
+    {
+      "id": "fandom-451",
+      "type": "weapon",
+      "name": "索尔之锤",
+      "aliases": [
+        "索尔之锤"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%B4%A2%E5%B0%94%E4%B9%8B%E9%94%A4",
+      "image": ""
+    },
+    {
+      "id": "fandom-3509",
+      "type": "weapon",
+      "name": "太刀剪·红",
+      "aliases": [
+        "太刀剪·红"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A4%AA%E5%88%80%E5%89%AA%C2%B7%E7%BA%A2",
+      "image": "img/weapon/1e482b8977e94b5cb31bd5336d1a960d07de6425.jpg"
+    },
+    {
+      "id": "fandom-3510",
+      "type": "weapon",
+      "name": "太刀剪·紫",
+      "aliases": [
+        "太刀剪·紫"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A4%AA%E5%88%80%E5%89%AA%C2%B7%E7%B4%AB",
+      "image": "img/weapon/96292d40e383138cb7450fd4e3163c4a6e2380cb.jpg"
+    },
+    {
+      "id": "fandom-2655",
+      "type": "weapon",
+      "name": "太刀剪•红",
+      "aliases": [
+        "太刀剪•红"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A4%AA%E5%88%80%E5%89%AA%E2%80%A2%E7%BA%A2",
+      "image": "img/weapon/1e482b8977e94b5cb31bd5336d1a960d07de6425.jpg"
+    },
+    {
+      "id": "fandom-2660",
+      "type": "weapon",
+      "name": "太刀剪•紫",
+      "aliases": [
+        "太刀剪•紫"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A4%AA%E5%88%80%E5%89%AA%E2%80%A2%E7%B4%AB",
+      "image": "img/weapon/96292d40e383138cb7450fd4e3163c4a6e2380cb.jpg"
+    },
+    {
+      "id": "fandom-387",
+      "type": "weapon",
+      "name": "特勤作战服",
+      "aliases": [
+        "特勤作战服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%89%B9%E5%8B%A4%E4%BD%9C%E6%88%98%E6%9C%8D",
+      "image": "img/weapon/fafb08c1b019d4c2f1e985f2b3f2ce92ee189054.jpg"
+    },
+    {
+      "id": "fandom-821",
+      "type": "weapon",
+      "name": "提尔的断腕",
+      "aliases": [
+        "提尔的断腕"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%8F%90%E5%B0%94%E7%9A%84%E6%96%AD%E8%85%95",
+      "image": "img/weapon/d2e445e308f534a1b9201d5b937d253be8ae1179.jpg"
+    },
+    {
+      "id": "fandom-276",
+      "type": "weapon",
+      "name": "体术高手(初段)",
+      "aliases": [
+        "体术高手(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E4%BD%93%E6%9C%AF%E9%AB%98%E6%89%8B(%E5%88%9D%E6%AE%B5)",
+      "image": ""
+    },
+    {
+      "id": "fandom-553",
+      "type": "weapon",
+      "name": "体术高手(高段)",
+      "aliases": [
+        "体术高手(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E4%BD%93%E6%9C%AF%E9%AB%98%E6%89%8B(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/e313e0613256afc7a1884224ab46a720e9334980.jpg"
+    },
+    {
+      "id": "fandom-155",
+      "type": "weapon",
+      "name": "天使",
+      "aliases": [
+        "天使"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A4%A9%E4%BD%BF",
+      "image": "img/weapon/fef66b251cf3cb20c2f687f9a75492fa662a237d.jpg"
+    },
+    {
+      "id": "fandom-284",
+      "type": "weapon",
+      "name": "投掷叫兽(初段)",
+      "aliases": [
+        "投掷叫兽(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%8A%95%E6%8E%B7%E5%8F%AB%E5%85%BD(%E5%88%9D%E6%AE%B5)",
+      "image": ""
+    },
+    {
+      "id": "fandom-607",
+      "type": "weapon",
+      "name": "投掷叫兽(高段)",
+      "aliases": [
+        "投掷叫兽(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%8A%95%E6%8E%B7%E5%8F%AB%E5%85%BD(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/44c2c3311f3778cc597c013e8af6508739fa9ed0.jpg"
+    },
+    {
+      "id": "fandom-3515",
+      "type": "weapon",
+      "name": "图图的头槌",
+      "aliases": [
+        "图图的头槌"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%9B%BE%E5%9B%BE%E7%9A%84%E5%A4%B4%E6%A7%8C",
+      "image": "img/weapon/9d119595d997914da64d0dc6f3be84212a19603a.jpg"
+    },
+    {
+      "id": "fandom-187",
+      "type": "weapon",
+      "name": "兔女郎装",
+      "aliases": [
+        "兔女郎装"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%85%94%E5%A5%B3%E9%83%8E%E8%A3%85",
+      "image": "img/weapon/6e9fc39262ad41b18e0ba5b99947b29de2bb23e4.jpg"
+    },
+    {
+      "id": "fandom-555",
+      "type": "weapon",
+      "name": "维达的复仇",
+      "aliases": [
+        "维达的复仇"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%BB%B4%E8%BE%BE%E7%9A%84%E5%A4%8D%E4%BB%87",
+      "image": ""
+    },
+    {
+      "id": "fandom-436",
+      "type": "weapon",
+      "name": "维克多·银弹",
+      "aliases": [
+        "维克多·银弹"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%BB%B4%E5%85%8B%E5%A4%9A%C2%B7%E9%93%B6%E5%BC%B9",
+      "image": ""
+    },
+    {
+      "id": "fandom-587",
+      "type": "weapon",
+      "name": "乌鲁德女神圣衣",
+      "aliases": [
+        "乌鲁德女神圣衣"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E4%B9%8C%E9%B2%81%E5%BE%B7%E5%A5%B3%E7%A5%9E%E5%9C%A3%E8%A1%A3",
+      "image": "img/weapon/18c41293e59ffb94e15a1e3aa47c7fab087dc943.jpg"
+    },
+    {
+      "id": "fandom-563",
+      "type": "weapon",
+      "name": "吸血诅咒",
+      "aliases": [
+        "吸血诅咒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%90%B8%E8%A1%80%E8%AF%85%E5%92%92",
+      "image": "img/weapon/8d1c3c74a190727dd826868954445417f02dcf8f.jpg"
+    },
+    {
+      "id": "fandom-381",
+      "type": "weapon",
+      "name": "西太平洋舰队制服",
+      "aliases": [
+        "西太平洋舰队制服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%A5%BF%E5%A4%AA%E5%B9%B3%E6%B4%8B%E8%88%B0%E9%98%9F%E5%88%B6%E6%9C%8D",
+      "image": "img/weapon/9c542d70671e950bb52e52e6284d137724bd3fd9.jpg"
+    },
+    {
+      "id": "fandom-444",
+      "type": "weapon",
+      "name": "希芙之怨",
+      "aliases": [
+        "希芙之怨"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%B8%8C%E8%8A%99%E4%B9%8B%E6%80%A8",
+      "image": ""
+    },
+    {
+      "id": "fandom-178",
+      "type": "weapon",
+      "name": "线膛燧发枪",
+      "aliases": [
+        "线膛燧发枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%BA%BF%E8%86%9B%E7%87%A7%E5%8F%91%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-271",
+      "type": "weapon",
+      "name": "霰弹女王(初段)",
+      "aliases": [
+        "霰弹女王(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%9C%B0%E5%BC%B9%E5%A5%B3%E7%8E%8B(%E5%88%9D%E6%AE%B5)",
+      "image": ""
+    },
+    {
+      "id": "fandom-599",
+      "type": "weapon",
+      "name": "霰弹女王(高段)",
+      "aliases": [
+        "霰弹女王(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%9C%B0%E5%BC%B9%E5%A5%B3%E7%8E%8B(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/3a6d30087560bed6007a2e1bff7cdf70d66c5160.jpg"
+    },
+    {
+      "id": "fandom-450",
+      "type": "weapon",
+      "name": "邪王真眼",
+      "aliases": [
+        "邪王真眼"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%82%AA%E7%8E%8B%E7%9C%9F%E7%9C%BC",
+      "image": "img/weapon/8b182b15d49cf0a3dccdd035f5299fa203970c03.jpg"
+    },
+    {
+      "id": "fandom-362",
+      "type": "weapon",
+      "name": "雄鹰霰弹枪",
+      "aliases": [
+        "雄鹰霰弹枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%9B%84%E9%B9%B0%E9%9C%B0%E5%BC%B9%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-447",
+      "type": "weapon",
+      "name": "修罗道",
+      "aliases": [
+        "修罗道"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E4%BF%AE%E7%BD%97%E9%81%93",
+      "image": "img/weapon/14b01c0fe456059750c9e9ef3ba148973bc3f61f.jpg"
+    },
+    {
+      "id": "fandom-3508",
+      "type": "weapon",
+      "name": "虚空·大剑",
+      "aliases": [
+        "虚空·大剑"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%99%9A%E7%A9%BA%C2%B7%E5%A4%A7%E5%89%91",
+      "image": ""
+    },
+    {
+      "id": "fandom-3518",
+      "type": "weapon",
+      "name": "妖刀·赤染樱",
+      "aliases": [
+        "妖刀·赤染樱"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A6%96%E5%88%80%C2%B7%E8%B5%A4%E6%9F%93%E6%A8%B1",
+      "image": "img/weapon/94691472b3095843aea6473b326519ff9ef5af88.jpg"
+    },
+    {
+      "id": "fandom-288",
+      "type": "weapon",
+      "name": "妖姬",
+      "aliases": [
+        "妖姬"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A6%96%E5%A7%AC",
+      "image": "img/weapon/efbfee86c48ca3fd9a9867f4400403678b8adc9e.jpg"
+    },
+    {
+      "id": "fandom-435",
+      "type": "weapon",
+      "name": "妖精之弓希尔文",
+      "aliases": [
+        "妖精之弓希尔文"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%A6%96%E7%B2%BE%E4%B9%8B%E5%BC%93%E5%B8%8C%E5%B0%94%E6%96%87",
+      "image": ""
+    },
+    {
+      "id": "fandom-438",
+      "type": "weapon",
+      "name": "耶梦加得之毒",
+      "aliases": [
+        "耶梦加得之毒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%80%B6%E6%A2%A6%E5%8A%A0%E5%BE%97%E4%B9%8B%E6%AF%92",
+      "image": "img/weapon/782f37afef62ceba9c1f256b18c5e35b5f551143.jpg"
+    },
+    {
+      "id": "fandom-248",
+      "type": "weapon",
+      "name": "医疗兵作战服",
+      "aliases": [
+        "医疗兵作战服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E5%8C%BB%E7%96%97%E5%85%B5%E4%BD%9C%E6%88%98%E6%9C%8D",
+      "image": "img/weapon/3f9f83c16e38fc2c090bafb81f227101fcc9352b.jpg"
+    },
+    {
+      "id": "fandom-621",
+      "type": "weapon",
+      "name": "移动召唤结界",
+      "aliases": [
+        "移动召唤结界"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%A7%BB%E5%8A%A8%E5%8F%AC%E5%94%A4%E7%BB%93%E7%95%8C",
+      "image": "img/weapon/c41b45c7364ce93746eb28f5b6a3dccc2f2ae498.jpg"
+    },
+    {
+      "id": "fandom-434",
+      "type": "weapon",
+      "name": "银河妖姬",
+      "aliases": [
+        "银河妖姬"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%93%B6%E6%B2%B3%E5%A6%96%E5%A7%AC",
+      "image": "img/weapon/ae8932cd8f03e4a247ba31c3ef0d71fa6ecedff7.jpg"
+    },
+    {
+      "id": "fandom-185",
+      "type": "weapon",
+      "name": "玉",
+      "aliases": [
+        "玉"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%8E%89",
+      "image": "img/weapon/fe4c7d29db42d697cb2d0c6a97f238fcb90488f5.jpg"
+    },
+    {
+      "id": "fandom-285",
+      "type": "weapon",
+      "name": "战地精英(初段)",
+      "aliases": [
+        "战地精英(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%88%98%E5%9C%B0%E7%B2%BE%E8%8B%B1(%E5%88%9D%E6%AE%B5)",
+      "image": ""
+    },
+    {
+      "id": "fandom-552",
+      "type": "weapon",
+      "name": "战地精英(高段)",
+      "aliases": [
+        "战地精英(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%88%98%E5%9C%B0%E7%B2%BE%E8%8B%B1(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/1fb7f35517a1294fdff49a2559dd2063500b1f9f.jpg"
+    },
+    {
+      "id": "fandom-2658",
+      "type": "weapon",
+      "name": "战轮妖精",
+      "aliases": [
+        "战轮妖精"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%88%98%E8%BD%AE%E5%A6%96%E7%B2%BE",
+      "image": "img/weapon/5475d145332fef3d3d51a132f2ffb485a40befa1.jpg"
+    },
+    {
+      "id": "fandom-592",
+      "type": "weapon",
+      "name": "战神无双",
+      "aliases": [
+        "战神无双"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%88%98%E7%A5%9E%E6%97%A0%E5%8F%8C",
+      "image": "img/weapon/e8e5ae888291cd7114aeef8df0c8c56f07e1b459.jpg"
+    },
+    {
+      "id": "fandom-445",
+      "type": "weapon",
+      "name": "这货不可能是葱棍",
+      "aliases": [
+        "这货不可能是葱棍"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E8%BF%99%E8%B4%A7%E4%B8%8D%E5%8F%AF%E8%83%BD%E6%98%AF%E8%91%B1%E6%A3%8D",
+      "image": "img/weapon/6d8b343914347314bd59ea913354bb74d3c081d0.jpg"
+    },
+    {
+      "id": "fandom-2663",
+      "type": "weapon",
+      "name": "针目缝",
+      "aliases": [
+        "针目缝"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E9%92%88%E7%9B%AE%E7%BC%9D",
+      "image": "img/weapon/10ab3aa1449349a73233435397cf73ce5b600a19.jpg"
+    },
+    {
+      "id": "fandom-612",
+      "type": "weapon",
+      "name": "正阳离子狙击步枪",
+      "aliases": [
+        "正阳离子狙击步枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E6%AD%A3%E9%98%B3%E7%A6%BB%E5%AD%90%E7%8B%99%E5%87%BB%E6%AD%A5%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-3517",
+      "type": "weapon",
+      "name": "罪之终结",
+      "aliases": [
+        "罪之终结"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/%E7%BD%AA%E4%B9%8B%E7%BB%88%E7%BB%93",
+      "image": "img/weapon/92f71466ecea42606f41bb77c2c8d48d4bcffa06.jpg"
+    },
+    {
+      "id": "fandom-3391",
+      "type": "weapon",
+      "name": "AK-74",
+      "aliases": [
+        "AK-74"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/AK-74",
+      "image": "img/weapon/699df86e71fa0df53f1373c45396e6db9bd4076e.jpg"
+    },
+    {
+      "id": "fandom-1351",
+      "type": "weapon",
+      "name": "AK47",
+      "aliases": [
+        "AK47"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/AK47",
+      "image": ""
+    },
+    {
+      "id": "fandom-386",
+      "type": "weapon",
+      "name": "AWSM狙击枪",
+      "aliases": [
+        "AWSM狙击枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/AWSM%E7%8B%99%E5%87%BB%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-2652",
+      "type": "weapon",
+      "name": "BR-爆裂之炎",
+      "aliases": [
+        "BR-爆裂之炎"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/BR-%E7%88%86%E8%A3%82%E4%B9%8B%E7%82%8E",
+      "image": ""
+    },
+    {
+      "id": "fandom-2614",
+      "type": "weapon",
+      "name": "BR-碧蓝之刃",
+      "aliases": [
+        "BR-碧蓝之刃"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/BR-%E7%A2%A7%E8%93%9D%E4%B9%8B%E5%88%83",
+      "image": "img/weapon/491c9efd602ab90f30912c8c667adc6a26d76f76.jpg"
+    },
+    {
+      "id": "fandom-2613",
+      "type": "weapon",
+      "name": "BR-黑暗割裂",
+      "aliases": [
+        "BR-黑暗割裂"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/BR-%E9%BB%91%E6%9A%97%E5%89%B2%E8%A3%82",
+      "image": "img/weapon/cb6b4a81626197e6bc86b6fa7594670531006572.jpg"
+    },
+    {
+      "id": "fandom-2618",
+      "type": "weapon",
+      "name": "BR-机械风暴",
+      "aliases": [
+        "BR-机械风暴"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/BR-%E6%9C%BA%E6%A2%B0%E9%A3%8E%E6%9A%B4",
+      "image": "img/weapon/3a3730b1808ba46334e2b1c5cee6f59f7c86a17f.jpg"
+    },
+    {
+      "id": "fandom-2656",
+      "type": "weapon",
+      "name": "BR-射手",
+      "aliases": [
+        "BR-射手"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/BR-%E5%B0%84%E6%89%8B",
+      "image": "img/weapon/e3b44a1afd6377fb83068d12e8d46361783a81b5.jpg"
+    },
+    {
+      "id": "fandom-2653",
+      "type": "weapon",
+      "name": "BR-心灵崩坏",
+      "aliases": [
+        "BR-心灵崩坏"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/BR-%E5%BF%83%E7%81%B5%E5%B4%A9%E5%9D%8F",
+      "image": ""
+    },
+    {
+      "id": "fandom-2714",
+      "type": "weapon",
+      "name": "BR系列",
+      "aliases": [
+        "BR系列"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/BR%E7%B3%BB%E5%88%97",
+      "image": "img/weapon/10206288b42d287307894f359eebbce7d335ed5e.jpg"
+    },
+    {
+      "id": "fandom-3394",
+      "type": "weapon",
+      "name": "Brynhildr KG-6",
+      "aliases": [
+        "Brynhildr KG-6"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Brynhildr_KG-6",
+      "image": "img/weapon/8f202971eb160dbadab86c24e43ffdb5b757fd0d.jpg"
+    },
+    {
+      "id": "fandom-3262",
+      "type": "weapon",
+      "name": "C90冲锋枪",
+      "aliases": [
+        "C90冲锋枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/C90%E5%86%B2%E9%94%8B%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-230",
+      "type": "weapon",
+      "name": "Desert Eagle",
+      "aliases": [
+        "Desert Eagle"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Desert_Eagle",
+      "image": ""
+    },
+    {
+      "id": "fandom-431",
+      "type": "weapon",
+      "name": "F4N9高爆火焰弹发射器",
+      "aliases": [
+        "F4N9高爆火焰弹发射器"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/F4N9%E9%AB%98%E7%88%86%E7%81%AB%E7%84%B0%E5%BC%B9%E5%8F%91%E5%B0%84%E5%99%A8",
+      "image": ""
+    },
+    {
+      "id": "fandom-3390",
+      "type": "weapon",
+      "name": "FN2000·觉醒",
+      "aliases": [
+        "FN2000·觉醒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/FN2000%C2%B7%E8%A7%89%E9%86%92",
+      "image": "img/weapon/925b166c2a1826ae98fad312dcc8ffa8981821ea.jpg"
+    },
+    {
+      "id": "fandom-198",
+      "type": "weapon",
+      "name": "FN2000R",
+      "aliases": [
+        "FN2000R"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/FN2000R",
+      "image": "img/weapon/ffed19012f876611c9df594efcc6839497c8c2cf.jpg"
+    },
+    {
+      "id": "fandom-3392",
+      "type": "weapon",
+      "name": "FN2000S",
+      "aliases": [
+        "FN2000S"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/FN2000S",
+      "image": "img/weapon/e85a69090b74ba022e59f13f39105c3ac5545231.jpg"
+    },
+    {
+      "id": "fandom-407",
+      "type": "weapon",
+      "name": "HECO-V3急救喷雾",
+      "aliases": [
+        "HECO-V3急救喷雾"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/HECO-V3%E6%80%A5%E6%95%91%E5%96%B7%E9%9B%BE",
+      "image": ""
+    },
+    {
+      "id": "fandom-240",
+      "type": "weapon",
+      "name": "HECO治疗喷雾",
+      "aliases": [
+        "HECO治疗喷雾"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/HECO%E6%B2%BB%E7%96%97%E5%96%B7%E9%9B%BE",
+      "image": ""
+    },
+    {
+      "id": "fandom-304",
+      "type": "weapon",
+      "name": "HECO治愈药水",
+      "aliases": [
+        "HECO治愈药水"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/HECO%E6%B2%BB%E6%84%88%E8%8D%AF%E6%B0%B4",
+      "image": ""
+    },
+    {
+      "id": "fandom-247",
+      "type": "weapon",
+      "name": "L115A3狙击步枪",
+      "aliases": [
+        "L115A3狙击步枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/L115A3%E7%8B%99%E5%87%BB%E6%AD%A5%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-400",
+      "type": "weapon",
+      "name": "M107远程狙击",
+      "aliases": [
+        "M107远程狙击"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M107%E8%BF%9C%E7%A8%8B%E7%8B%99%E5%87%BB",
+      "image": "img/weapon/593830027bbe4c65e98d47ee5f588a17557fe134.jpg"
+    },
+    {
+      "id": "fandom-769",
+      "type": "weapon",
+      "name": "M134迷你机枪",
+      "aliases": [
+        "M134迷你机枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M134%E8%BF%B7%E4%BD%A0%E6%9C%BA%E6%9E%AA",
+      "image": "img/weapon/1fa4d8d90cd9f4d4231744e0cba0ddaaf888b845.jpg"
+    },
+    {
+      "id": "fandom-245",
+      "type": "weapon",
+      "name": "M1911沙漠勇士",
+      "aliases": [
+        "M1911沙漠勇士"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M1911%E6%B2%99%E6%BC%A0%E5%8B%87%E5%A3%AB",
+      "image": ""
+    },
+    {
+      "id": "fandom-326",
+      "type": "weapon",
+      "name": "M2A1步兵地雷",
+      "aliases": [
+        "M2A1步兵地雷"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M2A1%E6%AD%A5%E5%85%B5%E5%9C%B0%E9%9B%B7",
+      "image": ""
+    },
+    {
+      "id": "fandom-395",
+      "type": "weapon",
+      "name": "M4A1卡宾枪",
+      "aliases": [
+        "M4A1卡宾枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M4A1%E5%8D%A1%E5%AE%BE%E6%9E%AA",
+      "image": "img/weapon/0ac4eef46b91df87d046b448b6bd0eecd2206baf.jpg"
+    },
+    {
+      "id": "fandom-3274",
+      "type": "weapon",
+      "name": "M4A1卡宾枪·灭",
+      "aliases": [
+        "M4A1卡宾枪·灭"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M4A1%E5%8D%A1%E5%AE%BE%E6%9E%AA%C2%B7%E7%81%AD",
+      "image": "img/weapon/a499ca6c15438e059f8cb950928a4c4a4745c812.jpg"
+    },
+    {
+      "id": "fandom-241",
+      "type": "weapon",
+      "name": "M4A3高爆手雷",
+      "aliases": [
+        "M4A3高爆手雷"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M4A3%E9%AB%98%E7%88%86%E6%89%8B%E9%9B%B7",
+      "image": ""
+    },
+    {
+      "id": "fandom-2133",
+      "type": "weapon",
+      "name": "M617左轮手枪",
+      "aliases": [
+        "M617左轮手枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M617%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-401",
+      "type": "weapon",
+      "name": "M72反装甲火箭",
+      "aliases": [
+        "M72反装甲火箭"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M72%E5%8F%8D%E8%A3%85%E7%94%B2%E7%81%AB%E7%AE%AD",
+      "image": ""
+    },
+    {
+      "id": "fandom-402",
+      "type": "weapon",
+      "name": "M84闪光弹",
+      "aliases": [
+        "M84闪光弹"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/M84%E9%97%AA%E5%85%89%E5%BC%B9",
+      "image": ""
+    },
+    {
+      "id": "fandom-53",
+      "type": "weapon",
+      "name": "Mac260电链锯",
+      "aliases": [
+        "Mac260电链锯"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Mac260%E7%94%B5%E9%93%BE%E9%94%AF",
+      "image": "img/weapon/3badc99d03ead00f97b9adf78e642e87d29850a5.jpg"
+    },
+    {
+      "id": "fandom-3430",
+      "type": "weapon",
+      "name": "Magnum Eagle",
+      "aliases": [
+        "Magnum Eagle"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Magnum_Eagle",
+      "image": ""
+    },
+    {
+      "id": "fandom-303",
+      "type": "weapon",
+      "name": "Mk2A1手雷",
+      "aliases": [
+        "Mk2A1手雷"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Mk2A1%E6%89%8B%E9%9B%B7",
+      "image": ""
+    },
+    {
+      "id": "fandom-338",
+      "type": "weapon",
+      "name": "MP5冲锋枪",
+      "aliases": [
+        "MP5冲锋枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/MP5%E5%86%B2%E9%94%8B%E6%9E%AA",
+      "image": "img/weapon/b155dd09fd9984ab6cdb6a783a29f451df290fc6.jpg"
+    },
+    {
+      "id": "fandom-432",
+      "type": "weapon",
+      "name": "MS99自动火炮",
+      "aliases": [
+        "MS99自动火炮"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/MS99%E8%87%AA%E5%8A%A8%E7%81%AB%E7%82%AE",
+      "image": "img/weapon/d7cc406d1fafcb9367f0ce22a0756930b344a541.jpg"
+    },
+    {
+      "id": "fandom-403",
+      "type": "weapon",
+      "name": "N2基因突变生化地雷",
+      "aliases": [
+        "N2基因突变生化地雷"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/N2%E5%9F%BA%E5%9B%A0%E7%AA%81%E5%8F%98%E7%94%9F%E5%8C%96%E5%9C%B0%E9%9B%B7",
+      "image": ""
+    },
+    {
+      "id": "fandom-373",
+      "type": "weapon",
+      "name": "Nova Pump",
+      "aliases": [
+        "Nova Pump"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Nova_Pump",
+      "image": ""
+    },
+    {
+      "id": "fandom-249",
+      "type": "weapon",
+      "name": "OL制服",
+      "aliases": [
+        "OL制服"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/OL%E5%88%B6%E6%9C%8D",
+      "image": "img/weapon/d226cdbab1c97bc81c62bd514521566b4200ceb4.jpg"
+    },
+    {
+      "id": "fandom-366",
+      "type": "weapon",
+      "name": "QGZ83自动火炮",
+      "aliases": [
+        "QGZ83自动火炮"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/QGZ83%E8%87%AA%E5%8A%A8%E7%81%AB%E7%82%AE",
+      "image": "img/weapon/290bf1a3c34e836a884c1d633e29a13224415f3a.jpg"
+    },
+    {
+      "id": "fandom-370",
+      "type": "weapon",
+      "name": "RPG13火箭筒",
+      "aliases": [
+        "RPG13火箭筒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/RPG13%E7%81%AB%E7%AE%AD%E7%AD%92",
+      "image": "img/weapon/8e78780c5848eeef9c25f12973d98e185ee9ecb7.jpg"
+    },
+    {
+      "id": "fandom-242",
+      "type": "weapon",
+      "name": "RPG7火箭筒",
+      "aliases": [
+        "RPG7火箭筒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/RPG7%E7%81%AB%E7%AE%AD%E7%AD%92",
+      "image": ""
+    },
+    {
+      "id": "fandom-42",
+      "type": "weapon",
+      "name": "RPG御者(初段)",
+      "aliases": [
+        "RPG御者(初段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/RPG%E5%BE%A1%E8%80%85(%E5%88%9D%E6%AE%B5)",
+      "image": "img/weapon/fcfcd03c9e27f1335ed07b1f1836841af325c8d5.jpg"
+    },
+    {
+      "id": "fandom-606",
+      "type": "weapon",
+      "name": "RPG御者(高段)",
+      "aliases": [
+        "RPG御者(高段)"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/RPG%E5%BE%A1%E8%80%85(%E9%AB%98%E6%AE%B5)",
+      "image": "img/weapon/d6e65669b5409998e9ee93072c6509e39fc7a2af.jpg"
+    },
+    {
+      "id": "fandom-408",
+      "type": "weapon",
+      "name": "Saiga-40独头弹枪",
+      "aliases": [
+        "Saiga-40独头弹枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Saiga-40%E7%8B%AC%E5%A4%B4%E5%BC%B9%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-308",
+      "type": "weapon",
+      "name": "Scout斥候步枪",
+      "aliases": [
+        "Scout斥候步枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Scout%E6%96%A5%E5%80%99%E6%AD%A5%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-429",
+      "type": "weapon",
+      "name": "Thunder50",
+      "aliases": [
+        "Thunder50"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/Thunder50",
+      "image": ""
+    },
+    {
+      "id": "fandom-452",
+      "type": "weapon",
+      "name": "ThunderG4自动步枪",
+      "aliases": [
+        "ThunderG4自动步枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/ThunderG4%E8%87%AA%E5%8A%A8%E6%AD%A5%E6%9E%AA",
+      "image": "img/weapon/1d496c439f1b966ed080e242401e6aa573dc85a4.jpg"
+    },
+    {
+      "id": "fandom-189",
+      "type": "weapon",
+      "name": "USP45手枪",
+      "aliases": [
+        "USP45手枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/USP45%E6%89%8B%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-3393",
+      "type": "weapon",
+      "name": "V制式机械风暴·觉醒",
+      "aliases": [
+        "V制式机械风暴·觉醒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/V%E5%88%B6%E5%BC%8F%E6%9C%BA%E6%A2%B0%E9%A3%8E%E6%9A%B4%C2%B7%E8%A7%89%E9%86%92",
+      "image": ""
+    },
+    {
+      "id": "fandom-3507",
+      "type": "weapon",
+      "name": "V制式试作型电锯",
+      "aliases": [
+        "V制式试作型电锯"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/V%E5%88%B6%E5%BC%8F%E8%AF%95%E4%BD%9C%E5%9E%8B%E7%94%B5%E9%94%AF",
+      "image": "img/weapon/90f64f27a78a7a949497e4a9fafb9a99f206c085.jpg"
+    },
+    {
+      "id": "fandom-3511",
+      "type": "weapon",
+      "name": "V制式试作型动力战斧",
+      "aliases": [
+        "V制式试作型动力战斧"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/V%E5%88%B6%E5%BC%8F%E8%AF%95%E4%BD%9C%E5%9E%8B%E5%8A%A8%E5%8A%9B%E6%88%98%E6%96%A7",
+      "image": "img/weapon/d9a43a4d1ece071e36cb34bad154fbbd521fa0a9.jpg"
+    },
+    {
+      "id": "fandom-3162",
+      "type": "weapon",
+      "name": "V制式试作型手炮",
+      "aliases": [
+        "V制式试作型手炮"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/V%E5%88%B6%E5%BC%8F%E8%AF%95%E4%BD%9C%E5%9E%8B%E6%89%8B%E7%82%AE",
+      "image": ""
+    },
+    {
+      "id": "fandom-3161",
+      "type": "weapon",
+      "name": "V制式试作型手枪",
+      "aliases": [
+        "V制式试作型手枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/V%E5%88%B6%E5%BC%8F%E8%AF%95%E4%BD%9C%E5%9E%8B%E6%89%8B%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-3273",
+      "type": "weapon",
+      "name": "V制式试作型自动步枪",
+      "aliases": [
+        "V制式试作型自动步枪"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/V%E5%88%B6%E5%BC%8F%E8%AF%95%E4%BD%9C%E5%9E%8B%E8%87%AA%E5%8A%A8%E6%AD%A5%E6%9E%AA",
+      "image": ""
+    },
+    {
+      "id": "fandom-2783",
+      "type": "weapon",
+      "name": "V制式战斗服·盗贼",
+      "aliases": [
+        "V制式战斗服·盗贼"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/V%E5%88%B6%E5%BC%8F%E6%88%98%E6%96%97%E6%9C%8D%C2%B7%E7%9B%97%E8%B4%BC",
+      "image": ""
+    },
+    {
+      "id": "fandom-306",
+      "type": "weapon",
+      "name": "WR750球棒",
+      "aliases": [
+        "WR750球棒"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/WR750%E7%90%83%E6%A3%92",
+      "image": "img/weapon/69b63502c7506285880c247d44564a755c5a4d90.jpg"
+    },
+    {
+      "id": "fandom-411",
+      "type": "weapon",
+      "name": "ZS-01诱导人形",
+      "aliases": [
+        "ZS-01诱导人形"
+      ],
+      "rarity": "",
+      "description": "",
+      "sourceUrl": "https://teos2.fandom.com/zh/wiki/ZS-01%E8%AF%B1%E5%AF%BC%E4%BA%BA%E5%BD%A2",
+      "image": "img/weapon/998f28277155e7519cf9294e119a4958b497888a.jpg"
+    }
+  ]
+}

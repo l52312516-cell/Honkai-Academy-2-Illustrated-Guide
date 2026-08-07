@@ -1,0 +1,19 @@
+{
+  "wikiApi": "https://teos2.fandom.com/zh/api.php",
+  "fullScan": {
+    "enabled": true,
+    "categoryDepth": 8,
+    "indexDepth": 6,
+    "excludeKeywords": ["图鉴", "简表", "地图掉落装备", "装备强化"],
+    "characterKeywords": ["角色", "人物", "主角"],
+    "weaponKeywords": ["武器", "装备", "服装", "衣服", "道具", "手枪", "自动步枪", "散弹枪", "狙击枪", "火箭筒", "近战", "投掷", "徽章", "使魔"]
+  },
+  "categories": [
+    { "name": "角色", "type": "character" },
+    { "name": "装备", "type": "weapon" },
+    { "name": "武器", "type": "weapon" }
+  ],
+  "pages": [
+    { "name": "装备图鉴", "type": "weapon" }
+  ]
+}

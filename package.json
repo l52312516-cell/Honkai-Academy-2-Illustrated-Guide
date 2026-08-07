@@ -1,0 +1,14 @@
+{
+  "name": "honkai-academy-2-illustrated-guide",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node ./scripts/build-catalog.mjs",
+    "import:moegirl": "node ./scripts/import-moegirl-html.mjs",
+    "pack": "node ./scripts/package-release.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
